@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Output files
+*.json
+listings/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
